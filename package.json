@@ -1,0 +1,20 @@
+{
+  "name": "eve-pi-agents-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "eval:runner": "cd agents/pi-runner && pnpm exec eve eval --strict",
+    "eval:model": "cd agents/pi-model && pnpm exec eve eval --strict"
+  },
+  "dependencies": {
+    "@balasivagn/eve-pi": "link:../eve-pi",
+    "@earendil-works/pi-ai": "^0.80.2",
+    "eve": "link:../eve/packages/eve"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.4",
+    "typescript": "^5.9.3"
+  }
+}
